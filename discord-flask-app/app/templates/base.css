@@ -1,0 +1,41 @@
+/* Center the button near the top */
+.top-center {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+/* Light-blue -> purple gradient pill button */
+#add-friends-btn {
+  pointer-events: auto;
+  background: linear-gradient(135deg, #7dd3fc 0%, #a78bfa 100%);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.12);
+  cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+
+/* Hover/focus states */
+#add-friends-btn:hover,
+#add-friends-btn:focus {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 36px rgba(99, 102, 241, 0.16);
+  outline: none;
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+  .top-center { top: 10px; }
+  #add-friends-btn { padding: 8px 14px; font-size: 14px; }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord-like App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to Discord-like App</h1>
+            <!-- Blue button that navigates to the route that renders base.html -->
+            <div style="margin-top:8px;">
+                <a href="{{ url_for('base') }}" style="background:#3b82f6;color:#fff;padding:8px 14px;border-radius:6px;text-decoration:none;display:inline-block;font-weight:600;">
+                    Open Base Template
+                </a>
+            </div>
+        </header>
+        <main>
+            <section class="channels">
+                <h2>Channels</h2>
+                <ul>
+                    <li># general</li>
+                    <li># random</li>
+                    <li># announcements</li>
+                </ul>
+            </section>
+            <section class="messages">
+                <h2>Messages</h2>
+                <div class="message">
+                    <strong>User1:</strong> Hello everyone!
+                </div>
+                <div class="message">
+                    <strong>User2:</strong> How's it going?
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2023 Discord-like App</p>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
